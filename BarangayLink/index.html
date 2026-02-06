@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlangSaTANAN - Community Assistance & E-Services</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/community.png">
+</head>
+<body>
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+        <i class="fas fa-sun"></i>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-hands-helping"></i>
+                <span>AlangSa<span class="logo-highlight">TANAN</span></span>
+            </a>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="documents.html" class="nav-link"><i class="fas fa-file-alt"></i> Document Requests</a></li>
+                <li><a href="eligibility.html" class="nav-link"><i class="fas fa-check-circle"></i> Eligibility Checker</a></li>
+                <li><a href="exchange.html" class="nav-link"><i class="fas fa-exchange-alt"></i> Help Exchange</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+<section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-container">
+        <div class="hero-content">
+            <div class="badge">Community Digital Services</div>
+            <h1 class="hero-title">Digital <span class="highlight">Community</span> Services</h1>
+            <p class="hero-subtitle">Skip the long lines. Access barangay services, check eligibility for assistance, and connect with your community - all online.</p>
+            
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-icon"><i class="fas fa-file-contract"></i></div>
+                    <div class="stat-content">
+                        <h3 id="documents-processed">84</h3>
+                        <p>Documents Processed</p>
+                    </div>
+                </div>
+                <div class="stat">
+                    <div class="stat-icon"><i class="fas fa-clock"></i></div>
+                    <div class="stat-content">
+                        <h3>1 Hour</h3>
+                        <p>Time Saved Per Request</p>
+                    </div>
+                </div>
+                <div class="stat">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <div class="stat-content">
+                        <h3 id="active-users">85</h3>
+                        <p>Active Community Users</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-buttons">
+                <a href="documents.html" class="btn btn-primary btn-lg btn-with-bg">
+                    <i class="fas fa-file-upload"></i> Request Document
+                </a>
+                <a href="exchange.html" class="btn btn-secondary btn-lg btn-with-bg">
+                    <i class="fas fa-handshake"></i> Offer Help
+                </a>
+                <a href="eligibility.html" class="btn btn-success btn-lg btn-with-bg">
+                    <i class="fas fa-check-double"></i> Check Eligibility
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="scroll-indicator">
+        <i class="fas fa-chevron-down"></i>
+    </div>
+</section>
+
+    <!-- Features Overview -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Transform Your <span class="highlight">Community Experience</span></h2>
+                <p class="section-subtitle">Three powerful e-services designed to make the community interactions faster, simpler, and more accessible</p>
+            </div>
+            
+            <div class="features-grid">
+                <!-- Feature 1: Document Requests -->
+                <div class="feature-card feature-card-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <div class="feature-badge">Most Requested</div>
+                    <h3>Online Barangay Document Requests</h3>
+                    <p>Request barangay clearance, residency certificates, and indigency certificates online. Skip the long lines and schedule pick-up at your convenience.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> No more waiting in lines</li>
+                        <li><i class="fas fa-check-circle"></i> Digital tracking</li>
+                        <li><i class="fas fa-check-circle"></i> Scheduled pick-up</li>
+                    </ul>
+                    <a href="documents.html" class="feature-link">
+                        Request Now <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <!-- Feature 2: Eligibility Checker -->
+                <div class="feature-card feature-card-2">
+                    <div class="feature-icon">
+                        <i class="fas fa-check-double"></i>
+                    </div>
+                    <div class="feature-badge">Smart Assistant</div>
+                    <h3>Assistance Eligibility Checker</h3>
+                    <p>Find out which community assistance programs you qualify for in minutes instead of multiple office visits.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> Personalized results</li>
+                        <li><i class="fas fa-check-circle"></i> Program matching</li>
+                        <li><i class="fas fa-check-circle"></i> Requirements checklist</li>
+                    </ul>
+                    <a href="eligibility.html" class="feature-link">
+                        Check Eligibility <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <!-- Feature 3: Help Exchange -->
+                <div class="feature-card feature-card-3">
+                    <div class="feature-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <div class="feature-badge">Community-Powered</div>
+                    <h3>Skills & Help Exchange</h3>
+                    <p>Connect with neighbors to offer skills, request help, and build a stronger, more supportive community network.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> Peer-to-peer support</li>
+                        <li><i class="fas fa-check-circle"></i> Skill sharing</li>
+                        <li><i class="fas fa-check-circle"></i> Local connections</li>
+                    </ul>
+                    <a href="exchange.html" class="feature-link">
+                        Join Exchange <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fas fa-info-circle"></i> About AlangSaTANAN</h2>
+                <p class="section-subtitle">Our mission to digitize and simplify community services</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Digital Transformation for Community Services</h3>
+                    <p>AlangSaTANAN is a digital platform designed to modernize and streamline barangay and community services, making them more accessible, efficient, and transparent for all community members.</p>
+                    
+                    <div class="mission-vision">
+                        <div class="mission">
+                            <h4><i class="fas fa-bullseye"></i> Our Mission</h4>
+                            <p>To provide convenient, accessible, and efficient digital community services that save time and resources for both residents and barangay staff.</p>
+                        </div>
+                        <div class="vision">
+                            <h4><i class="fas fa-eye"></i> Our Vision</h4>
+                            <p>To become the leading digital platform for community services, fostering stronger, more connected, and digitally empowered barangays across the country.</p>
+                        </div>
+                    </div>  
+                    
+                    <h3>Our Values</h3>
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <i class="fas fa-users"></i>
+                            <h4>Community First</h4>
+                            <p>We prioritize the needs and well-being of our community members in all our services.</p>
+                        </div>
+                        <div class="value-card">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Transparency</h4>
+                            <p>Clear processes and open communication in all barangay transactions.</p>
+                        </div>
+                        <div class="value-card">
+                            <i class="fas fa-bolt"></i>
+                            <h4>Efficiency</h4>
+                            <p>Streamlined services that save time and reduce bureaucracy.</p>
+                        </div>
+                        <div class="value-card">
+                            <i class="fas fa-heart"></i>
+                            <h4>Accessibility</h4>
+                            <p>Services designed to be accessible to all community members, regardless of technical skill.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-people-group"></i>
+                        <p>Building a Digital Community Together</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fas fa-envelope"></i> Contact Us</h2>
+                <p class="section-subtitle">Get in touch with AlangSaTANAN administrators</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3><i class="fas fa-map-marker-alt"></i> AlangSaTANAN Office</h3>
+                    <p><strong>Address:</strong> Community Center, Leon Kilat Street </p>
+                    <p><strong>Hours:</strong> Monday-Friday, 8:00 AM - 5:00 PM</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>0911 222 3333</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>alangsatanan@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-globe"></i>
+                            <div>
+                                <h4>Website</h4>
+                                <p>www.alangsatanan.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <h3>Send a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="contactName">Full Name</label>
+                                <input type="text" id="contactName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactEmail">Email Address</label>
+                                <input type="email" id="contactEmail" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactSubject">Subject</label>
+                            <input type="text" id="contactSubject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                        <div id="contactFormMessage"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-hands-helping"></i>
+                         <span>AlangSa<span class="logo-highlight">TANAN</span></span>
+                    </a>
+                    <p class="footer-description">Digital community services platform connecting residents with essential barangay and community resources.</p>
+                    <div class="theme-info">
+                        <i class="fas fa-palette"></i>
+                        <span>Current theme: <strong id="currentTheme">Light</strong></span>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Services</h4>
+                    <ul>
+                        <li><a href="documents.html"><i class="fas fa-file-alt"></i> Document Requests</a></li>
+                        <li><a href="eligibility.html"><i class="fas fa-check-circle"></i> Eligibility Checker</a></li>
+                        <li><a href="exchange.html"><i class="fas fa-exchange-alt"></i> Help Exchange</a></li>
+                        <li><a href="index.html#contact"><i class="fas fa-envelope"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Community Center</li>
+                        <li><i class="fas fa-phone"></i> 0911 222 3333</li>
+                        <li><i class="fas fa-envelope"></i> alangsatanan@gmail.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri, 8:00 AM - 5:00 PM</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Stay Connected</h4>
+                    <p>Subscribe for updates on new services and community announcements.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.twitter.com" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 AlangSaTANAN. All rights reserved. | Theme: "Community Assistance & E-Services"</p>
+                <p class="contest-notice"> IT CEBU EASTERN COLLEGE</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+    <script src="js/theme.js"></script>
+</body>
+</html>

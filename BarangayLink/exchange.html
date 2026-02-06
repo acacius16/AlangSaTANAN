@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Exchange - BarangayLink</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/community.png">
+</head>
+<body>
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+        <i class="fas fa-sun"></i>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-hands-helping"></i>
+                <span>AlangSa<span class="logo-highlight">TANAN</span></span>
+            </a>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="documents.html" class="nav-link"><i class="fas fa-file-alt"></i> Document Requests</a></li>
+                <li><a href="eligibility.html" class="nav-link"><i class="fas fa-check-circle"></i> Eligibility Checker</a></li>
+                <li><a href="exchange.html" class="nav-link active"><i class="fas fa-exchange-alt"></i> Help Exchange</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Skills Exchange Section -->
+    <section class="skills-exchange" id="exchange">
+        <div class="container">
+            <div class="page-header">
+                <h1><i class="fas fa-exchange-alt"></i> Skills & Help Exchange</h1>
+                <p class="page-subtitle">Connect with neighbors to offer or request help</p>
+                <a href="index.html" class="btn-back">
+                    <i class="fas fa-arrow-left"></i> Back to Home
+                </a>
+            </div>
+            
+            <div class="exchange-container">
+                <!-- Post Form -->
+                <div class="post-form-container">
+                    <h3><i class="fas fa-plus-circle"></i> Create a New Post</h3>
+                    <form id="helpPostForm">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="posterName">Your Name *</label>
+                                <input type="text" id="posterName" placeholder="Enter your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="postType">Post Type *</label>
+                                <select id="postType" required>
+                                    <option value="">Select type</option>
+                                    <option value="offer">I Want to Help (Offer)</option>
+                                    <option value="request">I Need Help (Request)</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="skillCategory">Skill/Help Category *</label>
+                            <select id="skillCategory" required>
+                                <option value="">Select category</option>
+                                <option value="tutoring">Tutoring/Education</option>
+                                <option value="repair">Repairs/Maintenance</option>
+                                <option value="shopping">Shopping/Delivery</option>
+                                <option value="caregiving">Caregiving/Childcare</option>
+                                <option value="tech">Technology Assistance</option>
+                                <option value="transportation">Transportation</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="postTitle">Title *</label>
+                            <input type="text" id="postTitle" placeholder="Brief title for your post" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="postDetails">Details *</label>
+                            <textarea id="postDetails" rows="4" placeholder="Describe what you can offer or need help with..." required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactMethod">Preferred Contact *</label>
+                            <input type="text" id="contactMethod" placeholder="Phone, email, or BarangayLink message" required>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Post to Community Board
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Community Board -->
+                <div class="community-board">
+                    <div class="board-header">
+                        <h3><i class="fas fa-bullhorn"></i> Community Help Board</h3>
+                        <div class="board-filters">
+                            <button class="filter-btn active" data-filter="all">All</button>
+                            <button class="filter-btn" data-filter="offer">Offers</button>
+                            <button class="filter-btn" data-filter="request">Requests</button>
+                        </div>
+                    </div>
+                    
+                    <div class="board-content" id="helpBoard">
+                        <!-- Posts will be dynamically inserted here -->
+                        <div class="no-posts">
+                            <i class="fas fa-comments"></i>
+                            <h4>No posts yet</h4>
+                            <p>Be the first to offer help or request assistance!</p>
+                        </div>
+                    </div>
+                    
+                    <div class="board-stats">
+                        <div class="stat">
+                            <span class="stat-count" id="offersCount">0</span>
+                            <span class="stat-label">Offers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-count" id="requestsCount">0</span>
+                            <span class="stat-label">Requests</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-count" id="totalPosts">0</span>
+                            <span class="stat-label">Total Posts</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Community Guidelines -->
+            <div class="guidelines-section">
+                <h3><i class="fas fa-shield-alt"></i> Community Guidelines</h3>
+                <div class="guidelines-content">
+                    <ul>
+                        <li><strong>Be Respectful:</strong> Treat all community members with kindness and respect.</li>
+                        <li><strong>Keep it Local:</strong> This platform is for our barangay community members only.</li>
+                        <li><strong>No Commercial Posts:</strong> This is for community help, not business advertising.</li>
+                        <li><strong>Be Safe:</strong> Meet in public places and verify identities before sharing personal information.</li>
+                        <li><strong>Report Issues:</strong> Report any suspicious activity to barangay officials immediately.</li>
+                        <li><strong>No Discrimination:</strong> We welcome all community members regardless of background.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-hands-helping"></i>
+                        <span>AlangSa<span class="logo-highlight">TANAN</span></span>
+                    </a>
+                    <p class="footer-description">Digital community services platform connecting residents with essential barangay and community resources.</p>
+                    <div class="theme-info">
+                        <i class="fas fa-palette"></i>
+                        <span>Current theme: <strong id="currentTheme">Light</strong></span>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Services</h4>
+                    <ul>
+                        <li><a href="documents.html"><i class="fas fa-file-alt"></i> Document Requests</a></li>
+                        <li><a href="eligibility.html"><i class="fas fa-check-circle"></i> Eligibility Checker</a></li>
+                        <li><a href="exchange.html"><i class="fas fa-exchange-alt"></i> Help Exchange</a></li>
+                        <li><a href="index.html#contact"><i class="fas fa-envelope"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Community Center</li>
+                        <li><i class="fas fa-phone"></i> 0911 222 3333</li>
+                        <li><i class="fas fa-envelope"></i> alangsatanan@gmail.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri, 8:00 AM - 5:00 PM</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Stay Connected</h4>
+                    <p>Subscribe for updates on new services and community announcements.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.twitter.com" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 AlangSaTANAN. All rights reserved. | Theme: "Community Assistance & E-Services"</p>
+                <p class="contest-notice"> IT CEBU EASTERN COLLEGE</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+    <script src="js/theme.js"></script>
+</body>
+</html>
